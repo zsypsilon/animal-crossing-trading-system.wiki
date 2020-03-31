@@ -55,7 +55,7 @@ Connection: close
 #### Header
 ```
 {
-	Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE2MjE1ODA2NjQsInVzZXJuYW1lIjoiemVkMiIsIm9yaWdfaWF0IjoxNTg1NTgwNjkxfQ.YYhs726-7rb9j14M2ECSycaPreo5HRG9iYu9NlxNTAc
+	Authorization: Bearer 
 }
 ```
 
