@@ -33,6 +33,41 @@ Connection: close
 {
   "code": 200,
   "expire": "2020-04-01T00:38:38+08:00",
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1ODU2NzI3MTgsIm9yaWdfaWF0IjoxNTg1NjY5MTE4LCJ1c2VybmFtZSI6Imthc3RuZXJvcnoifQ.wDdsh-iwYbuKpuXg9LK5pgG856xqODxoNN-MjkFCDJY"
+  "token": "eyJhbG"
 }
 ```
+
+## Refresh
+
+**Endpoint**: POST - http://ac.kastner.cn/api/v1/refresh
+
+**Description**: N/A
+
+#### Header
+```
+{
+	Authorization: Bearer 
+}
+```
+
+
+#### Body
+```
+
+```
+
+#### Response
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Tue, 31 Mar 2020 16:21:56 GMT
+Content-Length: 227
+Connection: close
+
+{
+  "code": 200,
+  "expire": "2020-04-01T01:21:56+08:00",
+  "token": "eyJhbGc"
+}
+```
+
